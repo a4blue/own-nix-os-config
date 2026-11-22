@@ -52,11 +52,6 @@
       flake = false;
     };
 
-    jellarr = {
-      url = "github:venkyr77/jellarr/v0.1.1";
-      inputs.nixpkgs.follows = "nixpkgs";
-    };
-
     lanzaboote = {
       url = "github:nix-community/lanzaboote/v1.2.0";
       inputs.nixpkgs.follows = "nixpkgs";

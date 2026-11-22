@@ -16,7 +16,6 @@
     ../../modules/nixos/home-manager-base.nix
     ../../modules/nixos/dashdot.nix
     ../../modules/nixos/homarr.nix
-    ../../modules/nixos/koillection.nix
     ../../modules/nixos/unmanic.nix
 
     ./configs/remote-disk-unlocking.nix

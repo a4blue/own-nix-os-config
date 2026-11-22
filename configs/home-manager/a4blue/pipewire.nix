@@ -1,6 +1,4 @@
-{pkgs, ...}: let
-  #inherit (pkgs) rnnoise-plugin calf lsp-plugins deepfilternet;
-in {
+{pkgs, ...}: {
   xdg.configFile."pipewire/pipewire.conf.d/61-rnnoise.conf" = {
     text = builtins.toJSON {
       "context.properties" = {

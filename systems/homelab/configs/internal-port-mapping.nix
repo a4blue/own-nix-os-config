@@ -16,7 +16,7 @@
   modules = {
     dashdot.port = 65535 - 9;
     homarr.port = 65535 - 10;
-    koillection.port = 65535 - 11;
+    #koillection.port = 65535 - 11;
     unmanic.port = 65535 - 12;
   };
 }

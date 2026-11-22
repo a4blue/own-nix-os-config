@@ -168,6 +168,5 @@ in {
   imports = [
     ./nginx.nix
     ./fail2ban.nix
-    inputs.jellarr.nixosModules.default
   ];
 }

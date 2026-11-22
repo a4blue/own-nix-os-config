@@ -7,7 +7,7 @@
     #nixpkgs.url = "github:nixos/nixpkgs/8e72e9888e67ce593df16546cd31e0d75544ad0d";
     nixpkgs-stable.url = "github:nixos/nixpkgs/nixos-unstable";
     # php and nginx fix
-    various-sec-fix.url = "github:nixos/nixpkgs/b8a59ac94c4c495610130c08e5b4c99c2758b571";
+    #various-sec-fix.url = "github:nixos/nixpkgs/b8a59ac94c4c495610130c08e5b4c99c2758b571";
 
     llm-pkgs.url = "git+https://codeberg.org/anish/llm-pkgs";
 

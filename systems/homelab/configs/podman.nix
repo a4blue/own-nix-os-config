@@ -4,12 +4,12 @@
   ####
   virtualisation = {
     containers.enable = true;
-    containers.containersConf.settings = {network.dns_bind_port = 5300;};
+    #containers.containersConf.settings = {network.dns_bind_port = 5300;};
     podman = {
       enable = true;
       dockerCompat = true;
       defaultNetwork.settings.dns_enabled = true;
-      defaultNetwork.settings.dns_bind_port = 5300;
+      #defaultNetwork.settings.dns_bind_port = 5300;
     };
   };
   virtualisation.oci-containers.backend = "podman";

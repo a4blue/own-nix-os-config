@@ -75,18 +75,7 @@
     nixpkgs-stable,
     flake-utils,
     ...
-  } @ inputs: let
-    inherit (self) outputs;
-    system = "x86_64-linux";
-    pkgs-stable = import nixpkgs-stable {
-      inherit system;
-      config.allowUnfree = true;
-      config.problems.handlers = {
-        # gtk2 is being used by lutris
-        "gtk+".broken = "warn";
-      };
-    };
-  in
+  } @ inputs:
     flake-utils.lib.eachDefaultSystem (
       system: let
         pkgs = import nixpkgs {inherit system;};
@@ -108,16 +97,28 @@
               statix
               nh
               nix-du
-              inputs.own-nixvim.packages.${pkgs.stdenv.hostPlatform.system}.default
+              inputs.own-nixvim.packages.${system}.default
             ];
             shellHook = ''
               export PS1="\n[\u@nix-shell:\w\]$:\n"
             '';
           };
         };
+        packages = import ./default.nix {inherit pkgs;};
       }
     )
-    // {
+    // (let
+      inherit (self) outputs;
+      system = "x86_64-linux";
+      pkgs-stable = import nixpkgs-stable {
+        inherit system;
+        config.allowUnfree = true;
+        config.problems.handlers = {
+          # gtk2 is being used by lutris
+          "gtk+".broken = "warn";
+        };
+      };
+    in {
       nixosConfigurations = {
         # nix build ./#nixosConfigurations.homelab.config.system.build.toplevel
         homelab = nixpkgs.lib.nixosSystem {
@@ -199,5 +200,5 @@
           ];
         };
       };
-    };
+    });
 }

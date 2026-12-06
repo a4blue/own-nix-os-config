@@ -1,6 +1,5 @@
 {
   config,
-  pkgs,
   ...
 }: let
   serviceDomain = "librechat.home.a4blue.me";

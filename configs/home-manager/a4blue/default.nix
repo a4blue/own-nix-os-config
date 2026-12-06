@@ -2,7 +2,6 @@
   pkgs,
   config,
   inputs,
-  pkgs-stable,
   ...
 }:
 with config; {

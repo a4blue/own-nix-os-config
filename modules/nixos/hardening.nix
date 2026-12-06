@@ -1,8 +1,4 @@
-{
-  config,
-  lib,
-  ...
-}: {
+_: {
   #boot.kernelParams = ["quiet"];
   #boot.consoleLogLevel = 0;
 

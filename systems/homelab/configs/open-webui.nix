@@ -1,6 +1,5 @@
 {
   config,
-  pkgs,
   ...
 }: let
   serviceDomain = "webui.home.a4blue.me";

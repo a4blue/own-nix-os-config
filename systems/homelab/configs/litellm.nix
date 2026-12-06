@@ -1,6 +1,5 @@
 {
   config,
-  pkgs,
   ...
 }: let
   serviceDomain = "litellm.home.a4blue.me";

@@ -1,7 +1,6 @@
 {
   fetchFromGitHub,
   stdenv,
-  lib,
   cmake,
   ffmpeg_9-headless,
   pkgconf,

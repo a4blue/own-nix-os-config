@@ -1,9 +1,4 @@
-{
-  lib,
-  pkgs,
-  config,
-  ...
-}: {
+_: {
   home.file = {
     ".config/eza/theme.yml".source = ./eza/theme.yml;
   };

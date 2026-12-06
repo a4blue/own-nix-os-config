@@ -1,4 +1,4 @@
-{config, ...}: {
+_: {
   services = {
     bazarr.settings.general.port = 65535;
     forgejo.settings.server.HTTP_PORT = 65535 - 1;

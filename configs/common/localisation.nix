@@ -1,9 +1,4 @@
-{
-  pkgs,
-  config,
-  inputs,
-  ...
-}: {
+_: {
   # Set your time zone.
   time.timeZone = "Europe/Berlin";
 

@@ -1,6 +1,5 @@
 {
   config,
-  pkgs,
   ...
 }: let
   serviceDomain = "mealie.home.a4blue.me";

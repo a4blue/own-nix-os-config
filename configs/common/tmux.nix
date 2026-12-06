@@ -1,10 +1,4 @@
-{
-  pkgs,
-  config,
-  inputs,
-  lib,
-  ...
-}: {
+_: {
   programs.tmux = {
     enable = true;
     clock24 = true;

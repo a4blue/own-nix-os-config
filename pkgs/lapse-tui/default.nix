@@ -1,12 +1,11 @@
 {
   fetchFromGitHub,
   stdenv,
-  lib,
   cmake,
   ftxui,
   lapse,
 }:
-stdenv.mkDerivation (finalAttrs: {
+stdenv.mkDerivation (_finalAttrs: {
   pname = "lapse-tui";
   version = "dev";
   src = fetchFromGitHub {

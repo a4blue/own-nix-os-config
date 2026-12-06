@@ -1,12 +1,11 @@
 {
   fetchFromGitHub,
   stdenv,
-  lib,
   libtool,
   autoreconfHook,
   pkgconf,
 }:
-stdenv.mkDerivation (finalAttrs: {
+stdenv.mkDerivation (_finalAttrs: {
   pname = "libfvad";
   version = "dev";
   src = fetchFromGitHub {

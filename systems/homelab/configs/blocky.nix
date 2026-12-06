@@ -29,15 +29,15 @@
       ];
       bootstrapDns = [
         {
-          upstream = "tcp-tls:ns4.de.dns.opennic.glue:65533#kekew.info";
+          upstream = "tcp-tls:ns4.de.dns.opennic.glue:65533#kekew.info"; # context error
           ips = ["80.153.146.105" "2003:a:812:5700::6"];
         }
         {
-          upstream = "tcp-tls:ns8.fr.dns.opennic.glue#opennic.i2pd.xyz";
+          upstream = "tcp-tls:ns8.fr.dns.opennic.glue#opennic.i2pd.xyz"; #cert error
           ips = ["91.190.185.43" "2001:470:1f15:b80::53"];
         }
         {
-          upstream = "tcp-tls:ns4.pl.dns.opennic.glue#opennic2.i2pd.xyz";
+          upstream = "tcp-tls:ns4.pl.dns.opennic.glue#opennic2.i2pd.xyz"; #offline
           ips = ["185.226.181.19" "2001:470:71:6dc::53"];
         }
       ];

@@ -71,30 +71,6 @@ in {
     path = lib.mkForce (with pkgs; [
       ffmpeg-full
       (let
-        stashapi = pkgs.python313.pkgs.buildPythonPackage rec {
-          pname = "stashapi";
-
-          version = "0.1.3";
-
-          src = pkgs.fetchPypi {
-            inherit pname version;
-
-            hash = "sha256-VS7e8HgsPkkt+Nk6H4cQQppkvVuyu473KfX3gEtuG1c=";
-          };
-
-          doCheck = false;
-
-          pyproject = true;
-
-          build-system = with python313Packages; [
-            hatchling
-            hatch-vcs
-            wheel
-          ];
-          dependencies = with python313Packages; [
-            requests
-          ];
-        };
         stashapp-tools = pkgs.python313.pkgs.buildPythonPackage rec {
           pname = "stashapp-tools";
 

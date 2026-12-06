@@ -1,6 +1,5 @@
 {
   lib,
-  pkgs,
   config,
   pkgs-stable,
   ...
@@ -44,13 +43,13 @@ in {
         lutris
         umu-launcher
         (heroic.override {
-          extraPkgs = pkgs: [
+          extraPkgs = _pkgs: [
             gamescope
             gamemode
             mangohud
             freetype
           ];
-          extraLibraries = pkgs: [freetype];
+          extraLibraries = _pkgs: [freetype];
         })
         mangohud
         protonup-qt

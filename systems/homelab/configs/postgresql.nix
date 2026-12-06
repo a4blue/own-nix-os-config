@@ -39,7 +39,7 @@
   environment.systemPackages = [
     (let
       newPostgres =
-        pkgs.postgresql_18.withPackages (pp: [
+        pkgs.postgresql_18.withPackages (_pp: [
         ]);
       cfg = config.services.postgresql;
     in

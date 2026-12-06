@@ -4,9 +4,7 @@
 {
   config,
   pkgs,
-  pkgs-stable,
   inputs,
-  outputs,
   lib,
   ...
 }: {

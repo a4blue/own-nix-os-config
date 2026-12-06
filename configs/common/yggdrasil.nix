@@ -1,7 +1,6 @@
 {
   lib,
   config,
-  pkgs,
   ...
 }:
 lib.mkIf config.services.yggdrasil.enable {

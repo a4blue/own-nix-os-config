@@ -30,7 +30,7 @@
     #lact
     podman-compose
     vulkan-tools
-    nvtopPackages.amd
+    nvtop
     fd
     gnupg
     sbctl

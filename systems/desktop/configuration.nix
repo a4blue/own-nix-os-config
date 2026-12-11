@@ -46,7 +46,7 @@
       #lact
       podman-compose
       vulkan-tools
-      nvtopPackages.amd
+      nvtop
       gnupg
       #libguestfs
       makemkv

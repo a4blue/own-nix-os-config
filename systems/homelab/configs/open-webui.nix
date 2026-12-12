@@ -1,7 +1,4 @@
-{
-  config,
-  ...
-}: let
+{config, ...}: let
   serviceDomain = "webui.home.a4blue.me";
 in {
   services = {

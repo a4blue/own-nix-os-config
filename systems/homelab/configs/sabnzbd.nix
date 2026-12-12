@@ -1,7 +1,4 @@
-{
-  config,
-  ...
-}: let
+{config, ...}: let
   serviceDomain = "sabnzbd.home.a4blue.me";
   stateDir = "sabnzbd";
 in {

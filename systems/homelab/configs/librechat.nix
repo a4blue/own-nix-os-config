@@ -1,7 +1,4 @@
-{
-  config,
-  ...
-}: let
+{config, ...}: let
   serviceDomain = "librechat.home.a4blue.me";
 in {
   sops.secrets = {

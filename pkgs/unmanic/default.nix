@@ -20,7 +20,7 @@ buildPythonApplication rec {
       --replace-fail "versioninfo.version()" '"${version}"' \
       --replace-fail "versioninfo.dev_status()" "False"
   '';
-  dependencies= with python313Packages; [
+  dependencies = with python313Packages; [
     setuptools
     schedule
     tornado

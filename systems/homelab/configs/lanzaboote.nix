@@ -1,7 +1,4 @@
-{
-  config,
-  ...
-}: {
+{config, ...}: {
   environment.persistence."${config.modules.impermanenceExtra.defaultPath}" = {
     directories = [
       {

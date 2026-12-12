@@ -1,7 +1,4 @@
-{
-  config,
-  ...
-}: let
+{config, ...}: let
   serviceDomain = "litellm.home.a4blue.me";
 in {
   sops.secrets = {

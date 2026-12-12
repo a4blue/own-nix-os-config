@@ -1,7 +1,4 @@
-{
-  config,
-  ...
-}:
+{config, ...}:
 with config; {
   imports = [
     ./localisation.nix

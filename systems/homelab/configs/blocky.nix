@@ -18,12 +18,12 @@
       log.level = "warn";
       upstreams.groups.default = [
         "https://ns1.at.dns.opennic.glue"
-        "tcp-tls:ns1.ca.dns.opennic.glue"
-        "tcp-tls:ns4.de.dns.opennic.glue:5350#kekew.info"
-        "tcp-tls:ns5.de.dns.opennic.glue#opennic-ns.egelhaus.de"
-        "tcp-tls:ns29.de.dns.opennic.glue#morbitzer.de"
-        "tcp-tls:ns5.fi.dns.opennic.glue#dns.froth.zone"
-        "tcp-tls:ns8.fr.dns.opennic.glue#opennic.i2pd.xyz"
+        "tcp-tls:atc-dns-na-east-01.sjmnic.org"
+        "tcp-tls:dot.kekew.info"
+        "tcp-tls:opennic-ns.egelhaus.de"
+        "tcp-tls:morbitzer.de"
+        "tcp-tls:dns.froth.zone"
+        #"tcp-tls:opennic.i2pd.xyz"
       ];
       bootstrapDns = [
         {
@@ -31,7 +31,7 @@
           ips = ["37.252.191.197" "2a00:63c1:10:197::2"];
         }
         {
-          upstream = "tcp-tls:ns1.ca.dns.opennic.glue";
+          upstream = "tcp-tls:ns1.ca.dns.opennic.glue#atc-dns-na-east-01.sjmnic.org";
           ips = ["148.113.235.58" "2607:5300:205:300::28a5"];
         }
         {
@@ -50,10 +50,10 @@
           upstream = "tcp-tls:ns5.fi.dns.opennic.glue#dns.froth.zone";
           ips = ["95.216.99.249" "2a01:4f9:2b:1305::2"];
         }
-        {
-          upstream = "tcp-tls:ns8.fr.dns.opennic.glue#opennic.i2pd.xyz";
-          ips = ["91.190.185.43" "2001:470:1f15:b80::53"];
-        }
+        #{
+        #  upstream = "tcp-tls:ns8.fr.dns.opennic.glue#opennic.i2pd.xyz";
+        #  ips = ["91.190.185.43" "2001:470:1f15:b80::53"];
+        #}
       ];
       customDNS = {
         customTTL = "5m";

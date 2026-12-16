@@ -1,6 +1,7 @@
 {
   config,
   pkgs,
+  outputs,
   ...
 }: let
   # Can only be set via UI for now
@@ -150,12 +151,13 @@ in {
     ];
   };
   ####
-  # Systemd fixes
+  # Systemd
   ####
-  systemd.services.jellyfin.environment.LIBVA_DRIVER_NAME = "iHD";
   systemd.services.jellyfin = {
     after = ["LargeMedia.mount" "bcachefs-large-media-mount.service"];
     serviceConfig = {RestartSec = 5;};
+    environment.LIBVA_DRIVER_NAME = "iHD";
+    path = [pkgs.whisper-cpp-vulkan outputs.packages.${pkgs.stdenv.hostPlatform.system}.lapse];
   };
   ####
   # Driver Permissions

@@ -1,4 +1,4 @@
-_: {
+{inputs, ...}: {
   nixpkgs.overlays = [
     (_final: prev: {
       #python313 = prev.python313.override {
@@ -15,6 +15,7 @@ _: {
       #  };
       #};
       mnamer2 = prev.callPackage ../packages/mnamer-fork/mnamer2.nix {};
+      inherit (inputs.bcachefs-1-40-x.legacyPackages.${prev.stdenv.hostPlatform.system}) bcachefs-tools;
       #php84 =inputs.various-sec-fix.legacyPackages.${prev.stdenv.hostPlatform.system}.php84;
       #inherit (inputs.stash-update.legacyPackages.${prev.stdenv.hostPlatform.system}) stash;
       #openldap = prev.openldap.overrideAttrs (_: {

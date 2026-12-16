@@ -1,4 +1,6 @@
-{pkgs ? import <nixpkgs> {}}: rec {
+{
+  pkgs ? import <nixpkgs> {},
+}: rec {
   lapse = pkgs.callPackage ./pkgs/lapse {inherit libfvad;};
   # TODO lapse-tui needs ftxui v6, but nixpkgs offers v7
   lapse-tui = pkgs.callPackage ./pkgs/lapse-tui {inherit lapse;};

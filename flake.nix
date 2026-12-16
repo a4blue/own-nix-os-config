@@ -8,6 +8,7 @@
     nixpkgs-stable.url = "github:nixos/nixpkgs/nixos-unstable";
     # php and nginx fix
     #various-sec-fix.url = "github:nixos/nixpkgs/b8a59ac94c4c495610130c08e5b4c99c2758b571";
+    bcachefs-1-40-x.url = "github:beviu/nixpkgs/bcachefs-1.40.1";
 
     llm-pkgs.url = "git+https://codeberg.org/anish/llm-pkgs";
 

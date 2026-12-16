@@ -6,7 +6,7 @@
     ollama = {
       enable = true;
       package = pkgs.ollama-vulkan;
-      loadModels = ["qwen3.8:27b" "kaelri/qwen3.5-mt:2b"];
+      loadModels = ["qwen4:35b-a3b" "qwen4:35b-a3b-q4_K_M"];
       syncModels = true;
       port = 11434;
       environmentVariables = {

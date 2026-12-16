@@ -52,6 +52,12 @@
       "unrar"
       "nrf-udev"
     ];
+  nixpkgs.overlays = [
+    (final: prev: {
+      inherit (inputs.bcachefs-1-40-x.legacyPackages.${prev.stdenv.hostPlatform.system}) bcachefs-tools;
+      #linuxKernel.packages.linux_7_3.bcachefs = inputs.bcachefs-1-40-x.legacyPackages.${prev.stdenv.hostPlatform.system}.linuxKernel.packages.linux_7_3.bcachefs;
+    })
+  ];
 
   programs = {
     fuse.enable = true;

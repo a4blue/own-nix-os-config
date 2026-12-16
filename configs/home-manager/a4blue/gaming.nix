@@ -4,7 +4,8 @@
   pkgs-stable,
   ...
 }:
-with lib; let
+with lib;
+let
   cfg = config.modules.gaming;
 in {
   options.modules.gaming = {

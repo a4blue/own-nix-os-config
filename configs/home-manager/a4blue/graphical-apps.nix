@@ -4,7 +4,8 @@
   pkgs-stable,
   ...
 }:
-with lib; let
+with lib;
+let
   cfg = config.modules.graphicalApps;
 in {
   options.modules.graphicalApps = {

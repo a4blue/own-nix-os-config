@@ -25,7 +25,7 @@ with config; {
   home = {
     username = "a4blue";
     homeDirectory = "/home/a4blue";
-    stateVersion = "26.05";
+    stateVersion = "27.05";
     keyboard = null;
     packages = with pkgs; [
       wget

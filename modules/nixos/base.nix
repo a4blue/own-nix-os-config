@@ -9,7 +9,7 @@
   ];
   hardware.enableRedistributableFirmware = true;
 
-  system.stateVersion = "26.05";
+  system.stateVersion = "27.05";
   sops.secrets.githubPat = {mode = "0777";};
 
   programs = {

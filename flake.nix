@@ -4,7 +4,7 @@
   inputs = {
     # Nixpkgs
     nixpkgs.url = "github:nixos/nixpkgs/nixos-unstable-small";
-    #nixpkgs.url = "github:nixos/nixpkgs/8e72e9888e67ce593df16546cd31e0d75544ad0d";
+    nixpkgs-old.url = "github:nixos/nixpkgs/2aba0900fca9fc9945e1326c1547be52fbb93410";
     nixpkgs-stable.url = "github:nixos/nixpkgs/nixos-unstable";
     bcachefs-1-40-x.url = "github:beviu/nixpkgs/bcachefs-1.40.1";
 

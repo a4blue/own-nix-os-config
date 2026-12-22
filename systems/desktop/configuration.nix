@@ -35,6 +35,7 @@
     };
     systemPackages = with pkgs; [
       gparted
+      exfatprogs
       uutils-coreutils
       rsync
       ncdu

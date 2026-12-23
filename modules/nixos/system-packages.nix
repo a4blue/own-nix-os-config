@@ -38,6 +38,7 @@
     mnamer2
     curlFull
     bat
-    devenv
+    # TODO
+    #devenv
   ];
 }

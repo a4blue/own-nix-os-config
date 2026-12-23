@@ -157,7 +157,11 @@ in {
     after = ["LargeMedia.mount" "bcachefs-large-media-mount.service"];
     serviceConfig = {RestartSec = 5;};
     environment.LIBVA_DRIVER_NAME = "iHD";
-    path = [pkgs.whisper-cpp-vulkan outputs.packages.${pkgs.stdenv.hostPlatform.system}.lapse];
+    path = [
+      # TODO
+      #pkgs.whisper-cpp-vulkan
+      outputs.packages.${pkgs.stdenv.hostPlatform.system}.lapse
+    ];
   };
   ####
   # Driver Permissions

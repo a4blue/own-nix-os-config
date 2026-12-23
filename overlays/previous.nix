@@ -15,10 +15,9 @@
       #  };
       #};
       mnamer2 = prev.callPackage ../packages/mnamer-fork/mnamer2.nix {};
-      llama-cpp = inputs.nixpkgs-old.legacyPackages.${prev.stdenv.hostPlatform.system}.llama-cpp;
-      inherit (inputs.bcachefs-1-40-x.legacyPackages.${prev.stdenv.hostPlatform.system}) bcachefs-tools;
-      #php84 =inputs.various-sec-fix.legacyPackages.${prev.stdenv.hostPlatform.system}.php84;
-      #inherit (inputs.stash-update.legacyPackages.${prev.stdenv.hostPlatform.system}) stash;
+      #llama-cpp = inputs.nixpkgs-old.legacyPackages.${prev.stdenv.hostPlatform.system}.llama-cpp;
+      #ollama-vulkan = inputs.nixpkgs-old.legacyPackages.${prev.stdenv.hostPlatform.system}.ollama-vulkan;
+      #inherit (inputs.bcachefs-1-40-x.legacyPackages.${prev.stdenv.hostPlatform.system}) bcachefs-tools;
       #openldap = prev.openldap.overrideAttrs (_: {
       #  doCheck = false;
       #});

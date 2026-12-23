@@ -4,7 +4,8 @@
     # Main Config
     ####
     ollama = {
-      enable = true;
+      # TODO
+      enable = false;
       package = pkgs.ollama-vulkan;
       loadModels = ["qwen4:35b-a3b" "qwen4:35b-a3b-q4_K_M"];
       syncModels = true;

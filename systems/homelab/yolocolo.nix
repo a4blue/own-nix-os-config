@@ -7,9 +7,11 @@
       networkConfig = {
         IPv6AcceptRA = "yes";
         IPv6PrivacyExtensions = "no";
+        DHCP = "no";
       };
       matchConfig = {Name = "enp87s0";};
     };
   };
+  systemd.network.enable = true;
   networking.interfaces."enp87s0".macAddress = "0C:83:F6:7D:73:2E";
 }

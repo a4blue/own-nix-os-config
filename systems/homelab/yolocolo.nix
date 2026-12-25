@@ -7,12 +7,14 @@
   systemd.network.networks = {
     "enp87s0" = {
       enable = true;
+      dns = ["2001:67c:20a1:2228::123" "2001:67c:20a1:2228::67"];
       #DHCP = false;
       address = ["2001:67c:20a1:1561:e83:f6ff:fe7d:732e"];
       networkConfig = {
         IPv6AcceptRA = "yes";
         IPv6PrivacyExtensions = "no";
-        DHCP = "no";
+        # Github still needs ipv4, wtf
+        #DHCP = "no";
       };
       matchConfig = {Name = "enp87s0";};
     };
@@ -30,6 +32,9 @@
         }
     }
   '';
+  #nix.firewall.extraNftablesRules = [
+  #  "ip6 saddr 2001:67c:20a1::/48 reject"
+  #];
   # copyparty
   nixpkgs.overlays = [inputs.copyparty.overlays.default];
   services.copyparty = {

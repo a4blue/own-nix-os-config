@@ -32,6 +32,34 @@ lib.mkIf config.programs.ssh.enable {
         "UserKnownHostsFile" = "~/.ssh/homelab-unlock_known_hosts";
         "IdentityFile" = "~/.ssh/id_ed25519_sk_rk_9bff4ca58ab54a4c9973715e8c409e737b0df72132906345c58b885107431f4d";
       };
+      "yolocolo-unlock" = {
+        HostName = "12001:67c:20a1:1561:e83:f6ff:fe7d:732e";
+        User = "root";
+
+        "UserKnownHostsFile" = "~/.ssh/yolocolo-unlock_known_hosts";
+        "PKCS11Provider" = "/run/current-system/sw/lib/libtpm2_pkcs11.so";
+      };
+      "yolocolo" = {
+        HostName = "2001:67c:20a1:1561:e83:f6ff:fe7d:732e";
+        User = "a4blue";
+
+        "UserKnownHostsFile" = "~/.ssh/yolocolo_known_hosts";
+        "PKCS11Provider" = "/run/current-system/sw/lib/libtpm2_pkcs11.so";
+      };
+      "c3net-unlock" = {
+        HostName = "2001:67c:20a1:1028:e83:f6ff:fe7d:732e";
+        User = "root";
+
+        "UserKnownHostsFile" = "~/.ssh/c3net-unlock_known_hosts";
+        "PKCS11Provider" = "/run/current-system/sw/lib/libtpm2_pkcs11.so";
+      };
+      "c3net" = {
+        HostName = "2001:67c:20a1:1028:e83:f6ff:fe7d:732e";
+        User = "a4blue";
+
+        "UserKnownHostsFile" = "~/.ssh/c3net_known_hosts";
+        "PKCS11Provider" = "/run/current-system/sw/lib/libtpm2_pkcs11.so";
+      };
       "*" = {
         "ForwardAgent" = "no";
         "AddKeysToAgent" = "confirm 4h";

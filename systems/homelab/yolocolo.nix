@@ -1,4 +1,9 @@
-{config, ...}: {
+{
+  config,
+  inputs,
+  pkgs,
+  ...
+}: {
   systemd.network.networks = {
     "enp87s0" = {
       enable = true;
@@ -16,4 +21,38 @@
   networking.interfaces."enp87s0".macAddress = "0C:83:F6:7D:73:2E";
   networking.useDHCP = false;
   networking.useNetworkd = false;
+  # copyparty
+  nixpkgs.overlays = [inputs.copyparty.overlays.default];
+  services.copyparty = {
+    #package = inputs.copyparty.
+    #package = pkgs.copyparty.override {
+    # provides exiftool for bin/hooks/image-noexif.py
+    #    extraPackages = [ pkgs.exiftool ];
+    #  };
+    enable = true;
+    settings = {
+      p = "80,443";
+      ftp = "3921";
+    };
+    #accounts = {};
+    volumes = {
+      "/Movies" = {
+        path = "/LargeMedia/smb/Movies Sorted New";
+        access = {r = "*";};
+      };
+      "/Series" = {
+        path = "/LargeMedia/smb/Series Sorted";
+        access = {r = "*";};
+      };
+    };
+  };
+  systemd.services.copyparty.after = ["bcachefs-large-media-mount.service"];
+  #systemd.services."copyparty" = {
+  #  enable = true;
+  #  path = [];
+  #  after = ["bcachefs-large-media-mount"];
+  #  script = "";
+  #};
+  networking.firewall.allowedTCPPorts = [80 443 3921];
+  networking.firewall.allowedUDPPorts = [80 443 3921];
 }

@@ -9,6 +9,8 @@
     #bcachefs-1-40-x.url = "github:nixos/nixpkgs/9927fa2a0e7b885e5069efdae731a75fcc48c546";
     fix.url = "github:nixos/nixpkgs/fecad1098bcebbae80e4954b6fc1c8733a30027f";
 
+    copyparty.url = "github:9001/copyparty";
+
     llm-pkgs = {
       url = "git+https://codeberg.org/anish/llm-pkgs";
       inputs.nixpkgs.follows = "nixpkgs";
@@ -140,6 +142,7 @@
             inputs.impermanence.nixosModules.impermanence
             inputs.lanzaboote.nixosModules.lanzaboote
             inputs.llm-pkgs.nixosModules.litellm
+            inputs.copyparty.nixosModules.default
             ./systems/homelab/configuration.nix
             ./overlays/previous.nix
           ];

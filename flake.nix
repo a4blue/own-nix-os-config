@@ -7,6 +7,7 @@
     #nixpkgs.url = "github:nixos/nixpkgs/41313869bff02ea15daf55894dbfa311bb6af095";
     nixpkgs-stable.url = "github:nixos/nixpkgs/nixos-unstable";
     #bcachefs-1-40-x.url = "github:nixos/nixpkgs/9927fa2a0e7b885e5069efdae731a75fcc48c546";
+    fix.url = "github:nixos/nixpkgs/fecad1098bcebbae80e4954b6fc1c8733a30027f";
 
     llm-pkgs = {
       url = "git+https://codeberg.org/anish/llm-pkgs";

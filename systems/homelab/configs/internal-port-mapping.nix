@@ -14,9 +14,9 @@ _: {
     litellm.port = 65535 - 15;
   };
   modules = {
-    dashdot.port = 65535 - 9;
-    homarr.port = 65535 - 10;
+    #dashdot.port = 65535 - 9;
+    #homarr.port = 65535 - 10;
     #koillection.port = 65535 - 11;
-    unmanic.port = 65535 - 12;
+    #unmanic.port = 65535 - 12;
   };
 }

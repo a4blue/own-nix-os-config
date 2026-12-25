@@ -11,42 +11,41 @@
     ../../modules/nixos/impermanence.nix
     ../../modules/nixos/hardening.nix
     ../../modules/nixos/home-manager-base.nix
-    ../../modules/nixos/dashdot.nix
-    ../../modules/nixos/homarr.nix
-    ../../modules/nixos/unmanic.nix
-
     ./configs/remote-disk-unlocking.nix
     ./configs/podman.nix
-
-    # web services
-    ./configs/nextcloud.nix
-    ./configs/borgbackup.nix
-    ./configs/jellyfin.nix
-    ./configs/forgejo.nix
-    ./configs/sabnzbd.nix
-    ./configs/stash.nix
-    # other services
-    ./configs/samba.nix
-    ./configs/blocky.nix
-    ./configs/fail2ban.nix
-    ./configs/dynamic-dns.nix
-    ./configs/acme.nix
-    ./configs/postgresql.nix
-    ./configs/nginx.nix
-
-    ./configs/ncps.nix
-    ./configs/keycloak.nix
-    ./configs/unmanic.nix
-    ./configs/seerr.nix
     ./configs/large-media-mount.nix
     ./configs/lanzaboote.nix
     ./configs/internal-port-mapping.nix
-    ./configs/prometheus.nix
-    ./configs/grafana.nix
-    ./configs/mealie.nix
-    ./configs/ollama.nix
-    ./configs/open-webui.nix
-    ./configs/litellm.nix
+    #../../modules/nixos/dashdot.nix
+    #../../modules/nixos/homarr.nix
+    #../../modules/nixos/unmanic.nix
+    #./configs/borgbackup.nix
+
+    # web services
+    #./configs/nextcloud.nix
+    #./configs/jellyfin.nix
+    #./configs/forgejo.nix
+    #./configs/sabnzbd.nix
+    #./configs/stash.nix
+    # other services
+    #./configs/samba.nix
+    #./configs/blocky.nix
+    #./configs/fail2ban.nix
+    #./configs/dynamic-dns.nix
+    #./configs/acme.nix
+    #./configs/postgresql.nix
+    #./configs/nginx.nix
+
+    #./configs/ncps.nix
+    #./configs/keycloak.nix
+    #./configs/unmanic.nix
+    #./configs/seerr.nix
+    #./configs/prometheus.nix
+    #./configs/grafana.nix
+    #./configs/mealie.nix
+    #./configs/ollama.nix
+    #./configs/open-webui.nix
+    #./configs/litellm.nix
     #./configs/librechat.nix
 
     ../../configs/common

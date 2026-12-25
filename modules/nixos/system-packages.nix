@@ -28,14 +28,16 @@
     dust
     unrar-free
     ntfs3g
-    unar
+    # TODO
+    #unar
     p7zip
     keyutils
     usbutils
     inetutils
     eza
     fd
-    mnamer2
+    # TODO
+    #mnamer2
     curlFull
     bat
     # TODO

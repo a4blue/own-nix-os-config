@@ -51,22 +51,22 @@
     #accounts = {};
     volumes = {
       "/Movies" = {
-        path = "/LargeMedia/smb/Movies Sorted New";
+        path = "/LargeMedia/smb/Movies_1";
         access = {r = "*";};
       };
       "/Series" = {
-        path = "/LargeMedia/smb/Series Sorted";
+        path = "/LargeMedia/smb/Series_1";
         access = {r = "*";};
       };
     };
   };
   systemd.services.copyparty.after = ["bcachefs-large-media-mount.service"];
-  systemd.services.copyparty.serviceConfig.BindPaths = [
-    "/LargeMedia/smb/Movies\ Sorted\ New"
-    "/LargeMedia/smb/Series\ Sorted"
-    "/LargeMedia/smb/Movies Sorted New"
-    "/LargeMedia/smb/Series Sorted"
-  ];
+  #systemd.services.copyparty.serviceConfig.BindPaths = [
+  #  "/LargeMedia/smb/Movies\ Sorted\ New"
+  #  "/LargeMedia/smb/Series\ Sorted"
+  #  "/LargeMedia/smb/Movies Sorted New"
+  #  "/LargeMedia/smb/Series Sorted"
+  #];
   #systemd.services."copyparty" = {
   #  enable = true;
   #  path = [];

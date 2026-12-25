@@ -90,7 +90,7 @@
     };
     loader = {
       systemd-boot.enable = lib.mkForce false;
-      systemd-boot.configurationLimit = 5;
+      systemd-boot.configurationLimit = 15;
       efi.canTouchEfiVariables = true;
       timeout = 10;
     };

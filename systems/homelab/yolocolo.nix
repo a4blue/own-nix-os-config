@@ -14,7 +14,7 @@
         IPv6AcceptRA = "yes";
         IPv6PrivacyExtensions = "no";
         # Github still needs ipv4, wtf
-        #DHCP = "no";
+        DHCP = "yes";
       };
       matchConfig = {Name = "enp87s0";};
     };
@@ -45,7 +45,7 @@
     #  };
     enable = true;
     settings = {
-      p = "80,443";
+      #p = "80,443";
       ftp = "3921";
     };
     #accounts = {};
@@ -67,6 +67,6 @@
   #  after = ["bcachefs-large-media-mount"];
   #  script = "";
   #};
-  networking.firewall.allowedTCPPorts = [80 443 3921];
-  networking.firewall.allowedUDPPorts = [80 443 3921];
+  networking.firewall.allowedTCPPorts = [80 443 3921 3923];
+  networking.firewall.allowedUDPPorts = [80 443 3921 3923];
 }

@@ -61,6 +61,12 @@
     };
   };
   systemd.services.copyparty.after = ["bcachefs-large-media-mount.service"];
+  systemd.services.copyparty.serviceConfig.BindPaths = [
+    "/LargeMedia/smb/Movies\ Sorted\ New"
+    "/LargeMedia/smb/Series\ Sorted"
+    "/LargeMedia/smb/Movies Sorted New"
+    "/LargeMedia/smb/Series Sorted"
+  ];
   #systemd.services."copyparty" = {
   #  enable = true;
   #  path = [];

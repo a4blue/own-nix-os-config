@@ -1,6 +1,6 @@
 {config, ...}: {
   boot = {
-    kernelParams = ["ip=dhcp"];
+    #kernelParams = ["ip=dhcp"];
     initrd = {
       network = {
         enable = true;

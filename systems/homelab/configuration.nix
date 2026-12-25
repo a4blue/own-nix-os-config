@@ -6,6 +6,8 @@
   imports = [
     ./hardware-configuration.nix
 
+    ./yolocolo.nix
+
     # base stuff
     ../../modules/nixos/base.nix
     ../../modules/nixos/impermanence.nix
@@ -70,8 +72,9 @@
   programs.fuse.userAllowOther = true;
   programs.yazi.enable = true;
   networking = {
-    hostName = "homelab";
-    networkmanager.enable = true;
+    hostName = "a4bluehomelab";
+    # TODO change after congress
+    networkmanager.enable = false;
   };
 
   zramSwap.enable = true;

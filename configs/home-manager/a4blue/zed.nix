@@ -20,7 +20,8 @@ lib.mkIf config.programs.zed-editor.enable {
       # TODO
       #nixd
       php84
-      phpactor];
+      phpactor
+    ];
   };
   home.packages = [pkgs.nerd-fonts.fira-code];
 

@@ -24,17 +24,17 @@
   networking.useDHCP = false;
   networking.useNetworkd = false;
   networking.nftables.enable = true;
-  networking.nftables.ruleset = ''
-    table inet filter-external {
-        chain input {
-            # Reject external ipv6
-            ip6 saddr 2001:67c:20a1::/48 reject
-        }
-    }
-  '';
-  #nix.firewall.extraNftablesRules = [
-  #  "ip6 saddr 2001:67c:20a1::/48 reject"
-  #];
+  #networking.nftables.ruleset = ''
+  #  table inet filter {
+  #      chain input {
+  #          # Reject external ipv6
+  #          ip6 saddr 2001:67c:20a1::/48 reject
+  #      }
+  #  }
+  #'';
+  nix.firewall.extraNftablesRules = [
+    "ip6 saddr != 2001:67c:20a1::/48 reject"
+  ];
   # copyparty
   nixpkgs.overlays = [inputs.copyparty.overlays.default];
   services.copyparty = {

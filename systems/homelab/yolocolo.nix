@@ -65,6 +65,22 @@
         path = "/LargeMedia/smb/Series_1";
         access = {r = "*";};
       };
+      "/Hentai" = {
+        path = "/LargeMedia/smb/Hentai";
+        access = {r = "*";};
+      };
+      "/Porn" = {
+        path = "/LargeMedia/smb/Porn";
+        access = {r = "*";};
+      };
+      "/Games" = {
+        path = "/LargeMedia/smb/Games";
+        access = {r = "*";};
+      };
+      "/Series_Unsorted"={
+        path = "/LargeMedia/smb/Series_Unsorted";
+        access = {r = "*";};
+      };
     };
   };
   systemd.services.copyparty.after = ["bcachefs-large-media-mount.service"];

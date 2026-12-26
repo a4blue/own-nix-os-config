@@ -2,6 +2,7 @@
   config,
   inputs,
   pkgs,
+  lib,
   ...
 }: {
   systemd.network.networks = {
@@ -24,6 +25,12 @@
   networking.useDHCP = false;
   networking.useNetworkd = false;
   networking.nftables.enable = true;
+  networking.firewall.extraInputRules = ''
+    ip6 saddr != 2001:67c:20a1::/48 reject
+    tcp dport { 22, 3921, 3923 } accept
+    udp dport { 3921, 3923 } accept
+  '';
+  services.openssh.openFirewall = lib.mkForce false;
   #networking.nftables.ruleset = ''
   #  table inet filter {
   #      chain input {
@@ -32,9 +39,9 @@
   #      }
   #  }
   #'';
-  nix.firewall.extraNftablesRules = [
-    "ip6 saddr != 2001:67c:20a1::/48 reject"
-  ];
+  #nix.firewall.extraNftablesRules = [
+  #  "ip6 saddr != 2001:67c:20a1::/48 reject"
+  #];
   # copyparty
   nixpkgs.overlays = [inputs.copyparty.overlays.default];
   services.copyparty = {
@@ -73,6 +80,6 @@
   #  after = ["bcachefs-large-media-mount"];
   #  script = "";
   #};
-  networking.firewall.allowedTCPPorts = [80 443 3921 3923];
-  networking.firewall.allowedUDPPorts = [80 443 3921 3923];
+  #networking.firewall.allowedTCPPorts = [80 443 3921 3923];
+  #networking.firewall.allowedUDPPorts = [80 443 3921 3923];
 }

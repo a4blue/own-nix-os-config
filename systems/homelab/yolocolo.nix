@@ -81,6 +81,10 @@
         path = "/LargeMedia/smb/Series_Unsorted";
         access = {r = "*";};
       };
+      "/"={
+        path = "/LargeMedia/smb/fakeroot";
+        access = {r = "*";};
+      };
     };
   };
   systemd.services.copyparty.after = ["bcachefs-large-media-mount.service"];

@@ -25,6 +25,7 @@
   networking.useDHCP = false;
   networking.useNetworkd = false;
   networking.nftables.enable = true;
+  networking.jool.enable = true;
   networking.firewall.extraInputRules = ''
     ip6 saddr != 2001:67c:20a1::/48 reject
     tcp dport { 22, 3921, 3923 } accept

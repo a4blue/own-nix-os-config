@@ -10,7 +10,7 @@
       enable = true;
       dns = ["2001:67c:20a1:2228::123" "2001:67c:20a1:2228::67"];
       #DHCP = false;
-      address = ["2001:67c:20a1:1561:e83:f6ff:fe7d:732e"];
+      address = ["2001:67c:20a1:1561:e83:f6ff:fe7d:732e/64"];
       networkConfig = {
         IPv6AcceptRA = "yes";
         IPv6PrivacyExtensions = "no";
@@ -78,11 +78,11 @@
         path = "/LargeMedia/smb/Games";
         access = {r = "*";};
       };
-      "/Series_Unsorted"={
+      "/Series_Unsorted" = {
         path = "/LargeMedia/smb/Series_Unsorted";
         access = {r = "*";};
       };
-      "/"={
+      "/" = {
         path = "/LargeMedia/smb/fakeroot";
         access = {r = "*";};
       };

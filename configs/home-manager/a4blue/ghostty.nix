@@ -11,7 +11,7 @@ lib.mkIf config.programs.ghostty.enable {
       font-family = "FiraCode Nerd Font Mono";
       theme = "Everforest Dark Hard";
       bell-features = "system,attention,title";
-      shell-integration-features = "sudo,ssh-env,title";
+      shell-integration-features = "true";
     };
   };
 }

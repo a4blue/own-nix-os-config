@@ -15,6 +15,8 @@ in {
         misc = {
           bandwidth_max = "8M";
           bandwidth_perc = 60;
+          verify_xff_header = 1;
+          xff_trusted_hosts = "127.0.0.1";
           check_new_rel = 0;
           enable_https_verification = 1;
           download_dir = "/LargeMedia/smb/Sabnzbd/incomplete";

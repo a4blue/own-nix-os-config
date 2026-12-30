@@ -49,10 +49,10 @@ in {
       recommendedProxySettings = true;
       proxyWebsockets = true;
       proxyPass = "http://127.0.0.1:${builtins.toString config.modules.unmanic.port}/";
+      # TODO migrate to oauth proxy
       extraConfig = ''
-        allow 192.168.178.0/24;
-        allow fd00:0:3ea6:2fff:0:0:0:0/64;
-        deny all;
+        auth_basic           "Unmanic";
+        auth_basic_user_file /var/lib/nginx/unmanic;
       '';
     };
   };

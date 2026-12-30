@@ -6,7 +6,7 @@
   imports = [
     ./hardware-configuration.nix
 
-    ./yolocolo.nix
+    #./yolocolo.nix
 
     # base stuff
     ../../modules/nixos/base.nix
@@ -20,34 +20,34 @@
     ./configs/internal-port-mapping.nix
     #../../modules/nixos/dashdot.nix
     #../../modules/nixos/homarr.nix
-    #../../modules/nixos/unmanic.nix
+    ../../modules/nixos/unmanic.nix
     #./configs/borgbackup.nix
 
     # web services
-    #./configs/nextcloud.nix
-    #./configs/jellyfin.nix
-    #./configs/forgejo.nix
-    #./configs/sabnzbd.nix
-    #./configs/stash.nix
+    ./configs/nextcloud.nix
+    ./configs/jellyfin.nix
+    ./configs/forgejo.nix
+    ./configs/sabnzbd.nix
+    ./configs/stash.nix
     # other services
-    #./configs/samba.nix
-    #./configs/blocky.nix
-    #./configs/fail2ban.nix
-    #./configs/dynamic-dns.nix
-    #./configs/acme.nix
-    #./configs/postgresql.nix
-    #./configs/nginx.nix
+    ./configs/samba.nix
+    ./configs/blocky.nix
+    ./configs/fail2ban.nix
+    ./configs/dynamic-dns.nix
+    ./configs/acme.nix
+    ./configs/postgresql.nix
+    ./configs/nginx.nix
 
-    #./configs/ncps.nix
-    #./configs/keycloak.nix
-    #./configs/unmanic.nix
-    #./configs/seerr.nix
-    #./configs/prometheus.nix
-    #./configs/grafana.nix
-    #./configs/mealie.nix
-    #./configs/ollama.nix
-    #./configs/open-webui.nix
-    #./configs/litellm.nix
+    ./configs/ncps.nix
+    ./configs/keycloak.nix
+    ./configs/unmanic.nix
+    ./configs/seerr.nix
+    ./configs/prometheus.nix
+    ./configs/grafana.nix
+    ./configs/mealie.nix
+    ./configs/ollama.nix
+    ./configs/open-webui.nix
+    ./configs/litellm.nix
     #./configs/librechat.nix
 
     ../../configs/common

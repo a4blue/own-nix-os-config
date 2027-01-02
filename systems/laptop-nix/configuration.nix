@@ -24,8 +24,7 @@
     rsync
     ncdu
     qdirstat
-    # TODO
-    # pynitrokey
+    pynitrokey
     virtualgl
     libva-utils
     ffmpeg

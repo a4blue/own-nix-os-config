@@ -6,8 +6,7 @@ in {
     # Main Config
     ####
     open-webui = {
-      # TODO enable after fix
-      enable = false;
+      enable = true;
     };
 
     ####

@@ -40,8 +40,7 @@ in {
     // {
       packages = with pkgs-stable; [
         winetricks
-        # TODO
-        #bottles
+        bottles
         lutris
         umu-launcher
         (heroic.override {

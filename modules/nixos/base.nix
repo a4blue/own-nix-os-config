@@ -28,8 +28,7 @@
       experimental-features = ["nix-command" "flakes"];
       auto-optimise-store = false;
       extra-substituters = [
-        # TODO enable later
-        #"http://ncps.homelab.internal:8501"
+        "http://ncps.homelab.internal:8501"
         "https://nix-community.cachix.org"
         "https://devenv.cachix.org"
       ];

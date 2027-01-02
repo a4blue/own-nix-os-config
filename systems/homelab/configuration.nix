@@ -46,7 +46,7 @@
     ./configs/grafana.nix
     ./configs/mealie.nix
     ./configs/ollama.nix
-    ./configs/open-webui.nix
+    #./configs/open-webui.nix
     ./configs/litellm.nix
     #./configs/librechat.nix
 
@@ -72,9 +72,8 @@
   programs.fuse.userAllowOther = true;
   programs.yazi.enable = true;
   networking = {
-    hostName = "a4bluehomelab";
-    # TODO change after congress
-    networkmanager.enable = false;
+    hostName = "homelab";
+    networkmanager.enable = true;
   };
 
   zramSwap.enable = true;

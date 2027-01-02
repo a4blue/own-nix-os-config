@@ -17,8 +17,7 @@ lib.mkIf config.programs.zed-editor.enable {
     };
     extraPackages = with pkgs; [
       nil
-      # TODO
-      #nixd
+      nixd
       php84
       phpactor
     ];

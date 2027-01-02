@@ -28,8 +28,7 @@
     dust
     unrar-free
     ntfs3g
-    # TODO
-    #unar
+    unar
     p7zip
     keyutils
     usbutils
@@ -37,10 +36,9 @@
     eza
     fd
     # TODO
-    #mnamer2
+    # mnamer2
     curlFull
     bat
-    # TODO
-    #devenv
+    devenv
   ];
 }

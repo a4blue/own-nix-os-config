@@ -159,7 +159,7 @@ in {
     environment.LIBVA_DRIVER_NAME = "iHD";
     path = [
       # TODO
-      #pkgs.whisper-cpp-vulkan
+      pkgs.whisper-cpp-vulkan
       outputs.packages.${pkgs.stdenv.hostPlatform.system}.lapse
     ];
   };

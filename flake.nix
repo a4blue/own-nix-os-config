@@ -119,8 +119,6 @@
         inherit system;
         config.allowUnfree = true;
         config.problems.handlers = {
-          # gtk2 is being used by lutris
-          "gtk+".broken = "warn";
         };
       };
     in {

@@ -13,6 +13,7 @@ in {
       secretFiles = ["${config.sops.secrets.sabnzbdSecretFile.path}"];
       settings = {
         misc = {
+          inet_exposure = 5;
           bandwidth_max = "8M";
           bandwidth_perc = 60;
           verify_xff_header = 1;
